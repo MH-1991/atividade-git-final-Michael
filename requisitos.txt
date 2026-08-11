@@ -1,1 +1,3 @@
 O sistema tem que ter cadastro de usuario
+O sistema tem que informar as placas do veiculo
+O sistema devera ter as informacoes da empresa caso aconteca alguma coisa
