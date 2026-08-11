@@ -1,3 +1,4 @@
 equipe do projeto
 
 desenvolvedor: Danilo
+designer: Mateus
