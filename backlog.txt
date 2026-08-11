@@ -3,3 +3,4 @@ Criar tela de cadastro e alteracoes do cadastro
 Criar botao de registro para marcar horario
 Criar tela de selecao dos carros
 Criar tela de informacao de envio de ponto marcado
+Realizar testes de todas as telas
