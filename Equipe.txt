@@ -2,3 +2,4 @@ equipe do projeto
 
 desenvolvedor: Danilo
 designer: Mateus
+analista: Joao Pedro
